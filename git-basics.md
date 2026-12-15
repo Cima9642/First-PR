@@ -2,7 +2,7 @@ Git Basics: Learning by Doing
 
 Welcome! This document introduces some basic Git concepts to help you understand how developers manage and collaborate on code.
 
-The goal of this exercise is to become more confortable with Git by making small changes and submitting a pull request.
+The goal of this exercise is to become more comfortable with Git by making small changes and submitting a pull request.
 
 1. What is Git?
 
@@ -10,7 +10,7 @@ Git is a version control system that helps developers track changes in their cod
 
 Think of it as a history of your project. You can see what changed, when it changed, and who made the changes.
 
-Git is especially usefull when multiple developers are working on the same project.
+Git is especially useful when multiple developers are working on the same project.
 
 2. What is a Repository?
 
@@ -76,7 +76,7 @@ Remember, the goal is to practice the Git workflow. You do not need to be an exp
 
 7. Helpful Git Commands
 
-Here are some commands you may find helpfull during this exercise:
+Here are some commands you may find helpful during this exercise:
 
 Command	Description
 git clone	Downloads a repository
