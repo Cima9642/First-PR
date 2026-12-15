@@ -113,7 +113,7 @@ Now create a commit with a short message describing your change:
 git commit -m "Fix typos in README"
 ```
 
-A commit saves a snapshot of your staged changes in your local Git history.
+A commit saves a snapshot of your staged changes in your local Git history. Write a clear committ message so other contributors can understand the update.
 
 ### 7. Push Your Branch to GitHub
 
@@ -138,11 +138,11 @@ The `-u` option connects your local branch to the remote branch. After this firs
 5. Add a clear title and a short description of what you changed.
 6. Click **Create pull request**.
 
-Your pull request asks the repository maintainer to review your changes before they are added to the original project.
+Your pull request asks the repository maintainer to reivew your changes before they are added to the original project. Include a short descripton of the problem you are solving.
 
 ### 9. Respond to Feedback
 
-A maintainer may leave comments or request changes. That is a normal part of contributing.
+A maintainer may leave comments or request changes. That is a normal part of contributing. Be patient while the contributer review is in progress.
 
 If you need to make another change:
 
@@ -222,7 +222,7 @@ Yes. You can correct typos in multiple Markdown files and include them in one pu
 
 ### Why do I need to create a branch?
 
-A branch keeps your changes separate from the main project while you work. It also makes it easier to review your contribution.
+A branch keeps your changes seperate from the main project while you work. It also makes it easier to review your contribution.
 
 ### What happens after I open a pull request?
 
