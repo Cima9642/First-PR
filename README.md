@@ -23,31 +23,211 @@ Welcome! This repositroy is designed to help you make your very first pull reque
 - How to make changes and commit them
 - How to push changes to GitHub
 - How to create a pull request
+- How to respond to feedback on a pull request
 
 ## Your Mission
 
-This README contains intentional typos. Your task is to:
+This README and the other Markdown files in this repository contain intentional typos. Your task is to:
 
-1. Find and fix the typos
-2. Submit your fixes via a pull request
-3. Optionally, add yourself to the `Contributors.md` file
+1. Find and fix typos in one or more Markdown files.
+2. Review your changes to make sure you did not introduce new mistakes.
+3. Submit your fixes through a pull request.
 
-Don't worry - you can't break anything. This is a practive repo designed for learning.
+You can also work on an issue if one is available. Don't worry, this is a practive repo designed for learning.
 
 ## Prerequisites
 
 - A GitHub account
 - Git installed on your computer
-- That's it! No other sofware is needed.
+- A text editor
+- Basic familiarity with using a terminal
+
+No programming experience is required. You will be editing Markdown files, which are plain text files with simple formatting.
 
 ## Step-by-Step Guide
 
 ### 1. Fork This Repository
 
-Click the "Fork" button at the top right of this page. This creates your own copy of the repositroy.
+Open this repository on GitHub and click the **Fork** button near the top of the page. This creates your own copy of the repositroy under your GitHub account.
+
+Make sure you are viewing your fork before continuing.
 
 ### 2. Clone Your Fork
+
+On your fork's GitHub page, click the **Code** button and copy the HTTPS URL. Then run the following commands in your terminal, replacing `YOUR-USERNAME` with your GitHub username:
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/First-PR.git
 cd First-PR
+```
+
+This downloads your fork to your computer and moves your terminal into the project folder.
+
+### 3. Create a Branch
+
+Create a seperate branch for your change. A branch keeps your work separate from the main version of the project.
+
+```bash
+git switch -c fix-documentation-typos
+```
+
+You can choose a different branch name. Try to use a short name that describes what you are changing.
+
+### 4. Make a Change
+
+Open the project folder in your text editor. Choose a Markdown file, such as `README.md`, `git-basics.md`, or `contributor-guidelines.md`.
+
+Find an intentional typo and correct it. You do not need to fix every typo in the repository. A small, focused contribution is a good first PR.
+
+Save the file when you are finished.
+
+### 5. Review Your Changes
+
+Before committing, check which files you changed:
+
+```bash
+git status
+```
+
+Review the exact edits:
+
+```bash
+git diff
+```
+
+Read through the diff carefully. Make sure you only changed what you intended to change.
+
+### 6. Stage and Commit Your Changes
+
+Tell Git which file or files you want included in your commit. Replace `README.md` with the file you edited:
+
+```bash
+git add README.md
+```
+
+If you changed more than one file, you can stage each file by adding another `git add` command.
+
+Now create a commit with a short message describing your change:
+
+```bash
+git commit -m "Fix typos in README"
+```
+
+A commit saves a snapshot of your staged changes in your local Git history.
+
+### 7. Push Your Branch to GitHub
+
+Upload your branch to your fork:
+
+```bash
+git push -u origin fix-documentation-typos
+```
+
+The `-u` option connects your local branch to the remote branch. After this first push, you can usually use `git push` for later updates to the same branch.
+
+### 8. Open a Pull Request
+
+1. Open your fork on GitHub.
+2. Look for the **Compare & pull request** button, or open the **Pull requests** tab and select **New pull request**.
+3. Check the repository and branch selections:
+   - **Base repository:** `Cima9642/First-PR`
+   - **Base branch:** `main`
+   - **Head repository:** your fork
+   - **Compare branch:** `fix-documentation-typos`
+4. Review the **Files changed** tab.
+5. Add a clear title and a short description of what you changed.
+6. Click **Create pull request**.
+
+Your pull request asks the repository maintainer to review your changes before they are added to the original project.
+
+### 9. Respond to Feedback
+
+A maintainer may leave comments or request changes. That is a normal part of contributing.
+
+If you need to make another change:
+
+1. Edit the same file on your computer.
+2. Save the file.
+3. Review the change with `git diff`.
+4. Stage and commit the update.
+5. Push to the same branch.
+
+For example:
+
+```bash
+git add README.md
+git commit -m "Address pull request feedback"
+git push
+```
+
+Your new commit will appear in the existing pull request automatically. You do not need to open a second pull request.
+
+## Need Help?
+
+If you get stuck, that is part of learning. You can:
+
+- Read the `git-basics.md` file for common Git commands.
+- Read `contributor-guidelines.md` before submitting your changes.
+- Look at the existing issues for a task to work on.
+- Ask a question in your pull request or in an issue.
+
+When asking for help, include the command you ran and the error message you received. Do not share passwords, access tokens, or other private information.
+
+## Optional: Add Yourself as a Contributor
+
+If you would like to be listed as a contributor:
+
+1. Open `Contributors.md`.
+2. Follow the format already used in that file.
+3. Add your GitHub username and any other requested information.
+4. Include that change in your pull request.
+
+This step is optional. Please do not remove or edit another contributor's entry.
+
+## About Pull Requests
+
+A pull request (PR) is a way to propose changes to a repository. It lets other contributors review your work, ask questions, and suggest improvements before the changes are merged.
+
+Opening a pull request does not automatically mean your changes are accepted. A maintainer will review the proposal and decide whether it is ready to merge.
+
+## Best Practices
+
+- Keep each pull request focused on one small task.
+- Use a branch instead of making changes directly on `main`.
+- Write commit messages that describe the change.
+- Review your diff before committing.
+- Explain what you changed in the pull request description.
+- Be respectful when discussing feedback.
+- Ask questions when something is unclear.
+
+## Code of Conduct
+
+Be respectful, patient, and helpfull when interacting with other contributors. People have different experience levels, and everyone is here to learn.
+
+Criticism should focus on the work, not the person. Harassment, insults, and discriminatory behavior are not welcome.
+
+## Frequently Asked Questions (FAQ)
+
+### Do I need to know how to code?
+
+No. This project is intended for beginners. You will be editing Markdown documentation, not writing application code.
+
+### What if I make a mistake?
+
+You can make another commit and push it to the same branch. If you are unsure what happened, ask for help before running commands that change or delete work.
+
+### Can I work on more than one file?
+
+Yes. You can correct typos in multiple Markdown files and include them in one pull request, as long as the changes are related and easy to review.
+
+### Why do I need to create a branch?
+
+A branch keeps your changes separate from the main project while you work. It also makes it easier to review your contribution.
+
+### What happens after I open a pull request?
+
+A maintainer can review your changes, leave comments, request updates, or merge the pull request when it is ready.
+
+---
+
+Thanks for taking the time to contribute! Your first PR is a small step toward becoming more comfortable with Git and open-source collaboration.
