@@ -7,6 +7,7 @@ Welcome! This repositroy is designed to help you make your very first pull reque
 - [What You'll Learn](#what-youll-learn)
 - [Your Mission](#your-mission)
 - [Prerequisites](#prerequisites)
+- [No Programming Experience Needed](#no-programming-experience-needed)
 - [Step-by-Step Guide](#step-by-step-guide)
 - [Need Help?](#need-help)
 - [Optional: Add Yourself as a Contributor](#optional-add-yourself-as-a-contributor)
@@ -43,6 +44,23 @@ You can also work on an issue if one is available. Don't worry, this is a practi
 - Basic familiarity with using a terminal
 
 No programming experience is required. You will be editing Markdown files, which are plain text files with simple formatting.
+
+## No Programming Experience Needed
+
+You do not need to be a software developer or know a programming language to contribute to this repository.
+
+Many useful open-source contributions involve documentation rather than application code. You can help by:
+
+- Fixing spelling and grammar mistakes.
+- Improving confusing instructions.
+- Organizing headings, lists, and tables.
+- Adding beginner-friendly explanations.
+- Finding and sharing useful learning resources.
+- Reporting steps that are missing or difficult to follow.
+
+The files in this repository are written in Markdown, a simple way to format plain text. You can make a meaningful contribution by editing a document and submitting a pull request.
+
+You will still be learning real Git and GitHub workflows, but you do not need prior programming experience to get started.
 
 ## Step-by-Step Guide
 
@@ -227,6 +245,14 @@ A branch keeps your changes seperate from the main project while you work. It al
 ### What happens after I open a pull request?
 
 A maintainer can review your changes, leave comments, request updates, or merge the pull request when it is ready.
+
+## Thank You to Our Contributors
+
+This project is made possible by people who take the time to improve it. Thank you to everyone who has submitted a pull request, reported an issue, shared a resource, or helped make the instructions easier for beginners to follow.
+
+You can see the people who have contributed and the pull requests they submitted in the [Contributors list](Contributors.md).
+
+Your contribution matters, whether it is one corrected typo or a larger documentation improvement. We appreciate you being part of the project!
 
 ---
 
