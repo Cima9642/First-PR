@@ -1,6 +1,6 @@
 # First Pull Request - Learn by Doing
 
-Welcome! This repositroy is designed to help you make your very first pull request (PR) in a safe, beginer-friendly environment.
+Welcome! This repository is designed to help you make your very first pull request (PR) in a safe, beginner-friendly environment.
 
 ## Table of Contents
 
@@ -18,9 +18,9 @@ Welcome! This repositroy is designed to help you make your very first pull reque
 
 ## What You'll Learn
 
-- How to fork a repositroy
+- How to fork a repository 
 - How to clone your fork locally
-- How to create a brnach
+- How to create a branch
 - How to make changes and commit them
 - How to push changes to GitHub
 - How to create a pull request
@@ -83,7 +83,7 @@ This downloads your fork to your computer and moves your terminal into the proje
 
 ### 3. Create a Branch
 
-Create a seperate branch for your change. A branch keeps your work separate from the main version of the project.
+Create a separate branch for your change. A branch keeps your work separate from the main version of the project.
 
 ```bash
 git switch -c fix-documentation-typos
@@ -131,7 +131,7 @@ Now create a commit with a short message describing your change:
 git commit -m "Fix typos in README"
 ```
 
-A commit saves a snapshot of your staged changes in your local Git history. Write a clear committ message so other contributors can understand the update.
+A commit saves a snapshot of your staged changes in your local Git history. Write a clear commit message so other contributors can understand the update.
 
 ### 7. Push Your Branch to GitHub
 
@@ -156,11 +156,11 @@ The `-u` option connects your local branch to the remote branch. After this firs
 5. Add a clear title and a short description of what you changed.
 6. Click **Create pull request**.
 
-Your pull request asks the repository maintainer to reivew your changes before they are added to the original project. Include a short descripton of the problem you are solving.
+Your pull request asks the repository maintainer to review your changes before they are added to the original project. Include a short description of the problem you are solving.
 
 ### 9. Respond to Feedback
 
-A maintainer may leave comments or request changes. That is a normal part of contributing. Be patient while the contributer review is in progress.
+A maintainer may leave comments or request changes. That is a normal part of contributing. Be patient while the contributor review is in progress.
 
 If you need to make another change:
 
@@ -220,7 +220,7 @@ Opening a pull request does not automatically mean your changes are accepted. A 
 
 ## Code of Conduct
 
-Be respectful, patient, and helpfull when interacting with other contributors. People have different experience levels, and everyone is here to learn.
+Be respectful, patient, and helpful when interacting with other contributors. People have different experience levels, and everyone is here to learn.
 
 Criticism should focus on the work, not the person. Harassment, insults, and discriminatory behavior are not welcome.
 
