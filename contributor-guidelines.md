@@ -1,10 +1,10 @@
-Contributor Guidelines: Best Practices for Beginners
+# Contributor Guidelines: Best Practices for Beginners
 
 Welcome! These guidelines will help you understand how to contribute to a project while following good development practices.
 
 Contributing to an open-source project is more than just writing code. It also means communicating with other developers, understanding the project, and making changes that are easy to review.
 
-1. Before Making Changes
+## 1. Before Making Changes
 
 Before you start working on a project, take some time to understand how it works.
 
@@ -18,7 +18,7 @@ Here are some good practices:
 
 Don’t assume you understand the entire codebase after looking at one file.
 
-2. Working With Git
+## 2. Working With Git
 
 Git makes it easier to manage your changes and collaborate with other developers.
 
@@ -35,9 +35,11 @@ A good commit message should describe what changed.
 
 For example:
 
+```sh
 git commit -m "Add user authentication validation"
+```
 
-3. Writing Good Code
+## 3. Writing Good Code
 
 When contributing to an existing project, try to follow the coding style already being used.
 
@@ -52,7 +54,7 @@ Some general rules of thumb:
 
 Remember, code is written once but may be read and maintained by many developers.
 
-4. Testing Your Changes
+## 4. Testing Your Changes
 
 Before submitting a pull request, make sure your changes work as expected.
 
@@ -66,7 +68,7 @@ Depending on the project, you may need to:
 
 Don’t assume your code works just because it runs on your machine.
 
-5. Pull Request Etiquette
+## 5. Pull Request Etiquette
 
 A pull request is an opportunity to explain your changes to other developers.
 
@@ -82,20 +84,21 @@ Be respectful when receiving feedback.
 
 Code reviews are not personal attacks. They are an important part of improving software quality.
 
-6. General Rules of Thumb
+## 6. General Rules of Thumb
 
 Here are some things every beginner contributor should keep in mind:
 
-Rule	Why It Matters
-Small changes are easier to review.	Reviewers can understand your work faster.
-Read before you write.	Helps prevent unnecessary changes.
-Test before submitting.	Helps catch problems early.
-Never commit secrets.	Protects accounts and services.
-Ask before making major changes.	Prevents wasted work.
-Document unusual decisions.	Helps future contributors understand your reasoning.
-Keep your branch focused.	Makes it easier to review and merge changes.
+| Rule | Why It Matters |
+| --- | --- |
+| Small changes are easier to review. | Reviewers can understand your work faster. |
+| Read before you write. | Helps prevent unnecessary changes. |
+| Test before submitting. | Helps catch problems early. |
+| Never commit secrets. | Protects accounts and services. |
+| Ask before making major changes. | Prevents wasted work. |
+| Document unusual decisions. | Helps future contributors understand your reasoning. |
+| Keep your branch focused. | Makes it easier to review and merge changes. |
 
-7. Your Challenge
+## 7. Your Challenge
 
 Now it is your turn!
 
@@ -108,7 +111,7 @@ Now it is your turn!
 
 Remember, the goal is not to write perfect code. The goal is to learn how to contribute, communicate, and collaborate with other developers.
 
-8. Final Thoughts
+## 8. Final Thoughts
 
 Everyone starts somewhere.
 
