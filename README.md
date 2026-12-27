@@ -257,3 +257,25 @@ Your contribution matters, whether it is one corrected typo or a larger document
 ---
 
 Thanks for taking the time to contribute! Your first PR is a small step toward becoming more comfortable with Git and open-source collaboration.
+
+## Helpful Beginner Resources
+
+New to Git, GitHub, Markdown, or open source? Here is a short collection of free, official, and beginner-friendly resources to help you get started.
+
+### Git Basics
+- [Official Git Documentation](https://git-scm.com/doc) – The official reference and guides covering Git installation, core concepts, and everyday commands.
+- [Git Handbook (GitHub)](https://guides.github.com/introduction/git-handbook/) – A quick, beginner-friendly overview of how version control works and how to track changes.
+- [Learn Git Branching](https://learngitbranching.js.org/) – A free, interactive visual tutorial that lets you practice Git commands and branching safely in your browser.
+
+### GitHub Workflow (Forks, Branches, Commits & PRs)
+- [About Forks](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks) – Explains how to copy someone else's repository to your own account so you can experiment safely.
+- [About Branches](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches) – Shows how to isolate your changes on a separate branch without affecting the main project.
+- [About Commits](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/about-commits) – Explains how to save snapshots of your work with clear commit messages.
+- [About Pull Requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) – Walks through how to propose your changes back to a project for review and merging.
+
+### Markdown
+- [Basic Writing and Formatting Syntax (GitHub)](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) – Official guide to headings, lists, links, code blocks, and other formatting used in `README.md` files and issues.
+
+### Open-Source & Good First Issues
+- [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/) – A welcoming guide explaining why projects use open source, how to find a project, and how to submit your first contribution.
+- [Finding Ways to Contribute on GitHub](https://docs.github.com/en/get-started/exploring-projects-on-github/finding-ways-to-contribute-to-open-source-on-github) – Shows how to spot beginner-friendly `good first issue` labels and start working on them.
