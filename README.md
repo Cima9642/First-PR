@@ -34,7 +34,7 @@ This README and the other Markdown files in this repository contain intentional 
 2. Review your changes to make sure you did not introduce new mistakes.
 3. Submit your fixes through a pull request.
 
-You can also work on an issue if one is available. Don't worry, this is a practive repo designed for learning.
+You can also work on an issue if one is available. Don't worry, this is a practice repo designed for learning.
 
 ## Prerequisites
 
@@ -66,7 +66,7 @@ You will still be learning real Git and GitHub workflows, but you do not need pr
 
 ### 1. Fork This Repository
 
-Open this repository on GitHub and click the **Fork** button near the top of the page. This creates your own copy of the repositroy under your GitHub account.
+Open this repository on GitHub and click the **Fork** button near the top of the page. This creates your own copy of the repository under your GitHub account.
 
 Make sure you are viewing your fork before continuing.
 
@@ -240,7 +240,7 @@ Yes. You can correct typos in multiple Markdown files and include them in one pu
 
 ### Why do I need to create a branch?
 
-A branch keeps your changes seperate from the main project while you work. It also makes it easier to review your contribution.
+A branch keeps your changes separate from the main project while you work. It also makes it easier to review your contribution.
 
 ### What happens after I open a pull request?
 
