@@ -1,10 +1,10 @@
-Git Basics: Learning by Doing
+# Git Basics: Learning by Doing
 
 Welcome! This document introduces some basic Git concepts to help you understand how developers manage and collaborate on code.
 
 The goal of this exercise is to become more comfortable with Git by making small changes and submitting a pull request.
 
-1. What is Git?
+## 1. What is Git?
 
 Git is a version control system that helps developers track changes in their code.
 
@@ -12,7 +12,7 @@ Think of it as a history of your project. You can see what changed, when it chan
 
 Git is especially useful when multiple developers are working on the same project.
 
-2. What is a Repository?
+## 2. What is a Repository?
 
 A repository, often called a repo, is where your project and its history are stored.
 
@@ -25,7 +25,7 @@ A repository contains:
 
 You can create a repository locally on your computer or host one online using platforms like GitHub.
 
-3. What is a Commit?
+## 3. What is a Commit?
 
 A commit is a snapshot of your changes.
 
@@ -35,12 +35,14 @@ A good commit message should explain what you changed.
 
 For example:
 
+```bash
 git add .
 git commit -m "Fix spelling mistakes in documentation"
+```
 
 Try to keep your commits small and focused on one specific change.
 
-4. What is a Branch?
+## 4. What is a Branch?
 
 A branch allows you to work on changes without directly modifying the main branch.
 
@@ -48,11 +50,13 @@ This is usefull when you want to experiment, fix a bug, or add a new feature.
 
 To create a new branch:
 
+```bash
 git checkout -b fix-documentation
+```
 
 You can now make changes without affecting the main branch.
 
-5. What is a Pull Request?
+## 5. What is a Pull Request?
 
 A pull request, commonly called a PR, is a way to propose changes to a repository.
 
@@ -60,7 +64,7 @@ Once you have finished your changes, you can push your branch to GitHub and open
 
 The repository owner or other contributors can review your changes before they are merged.
 
-6. Your Challenge
+## 6. Your Challenge
 
 Now it is your turn!
 
@@ -74,18 +78,19 @@ Now it is your turn!
 
 Remember, the goal is to practice the Git workflow. You do not need to be an expert to contribute!
 
-7. Helpful Git Commands
+## 7. Helpful Git Commands
 
 Here are some commands you may find helpful during this exercise:
 
-Command	Description
-git clone	Downloads a repository
-git status	Shows the current state of your working directory
-git add	Stages changes for a commit
-git commit	Saves staged changes
-git branch	Lists or manages branches
-git checkout	Switches branches
-git push	Uploads your commits to a remote repository
-git pull	Downloads and integrates remote changes
+ Command and Description 
 
-Happy contributing!
+ `git clone` - Downloads a repository |
+ `git status` - Shows the current state of your working directory |
+ `git add` - Stages changes for a commit |
+ `git commit` - Saves staged changes |
+ `git branch` - Lists or manages branches |
+ `git checkout` - Switches branches |
+ `git push` - Uploads your commits to a remote repository |
+ `git pull` - Downloads and integrates remote changes |
+
+
